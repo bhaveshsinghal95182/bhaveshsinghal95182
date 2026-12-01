@@ -21,14 +21,15 @@ Bhavesh Singhal
   Backend, AI, and the small tools in between.
 
 bhavesh@portfolio:~$ ls projects
-recso              screen recorder and video editor for Windows
-kickstart-express  Express scaffolder, then add db and auth to it
-company-logos      shadcn-style CLI for company logo components
-messy-ui           animated React components, shadcn registry
-tweakcn-import     Figma plugin for tweakcn colour palettes
+recso        screen recorder and video editor, Rust capture engine
+aisprite     pixel art editor with an MCP drawing agent
+slatey       one folder per video, tools already pointed at it
+dukanbook    a shop's cash book, one sheet per business day
+anigoblin    current-season anime published to Telegram
+battd        battery daemon for this laptop
 
 bhavesh@portfolio:~$ cat now.txt
-Recso. Capture and encoding in Rust, editor in React.
+Recso, and the small services that keep this laptop and its media in order.
 
 bhavesh@portfolio:~$ open portfolio
 opening bhavesh.recso.dev
@@ -42,13 +43,14 @@ That prompt is not a screenshot. The site has a working terminal. Press <kbd>~</
 
 | project | stack |
 | :------ | :---- |
-| [**Recso**](https://recso.dev)<br>Screen recorder and video editor for Windows. The cursor is captured on its own layer, so you can restyle and smooth it after recording. | `TypeScript` `Rust` `React` |
-| [**Kickstart Express**](https://github.com/bhaveshsinghal95182/kickstart-express)<br>Scaffolds an Express app in one command. `add db` and `add auth` keep it useful after minute one. | `TypeScript` `Node.js` `Inquirer` |
-| [**Company Logos**](https://logos-www.vercel.app)<br>Copies company logo components straight into your project, the way shadcn does. TSX or JSX, your call. | `TypeScript` `Node.js` `React` |
-| [**Messy UI**](https://messyui.dev)<br>Animated React components, installed through the shadcn registry. | `Next.js` `GSAP` `Motion` |
-| [**tweakcn CSS Import**](https://www.figma.com/community/plugin/1533799530090421982/tweakcn-css-import)<br>A Figma plugin that reads a tweakcn theme's CSS variables and builds the palette for you. | `TypeScript` `Figma API` |
+| [**Recso**](https://recso.dev)<br>Screen recorder and video editor for Windows, macOS and Linux. The cursor is captured on its own layer, so you can restyle and smooth it after recording. | `TypeScript` `Rust` `React` |
+| [**aisprite**](https://aisprite.vercel.app)<br>A pixel art editor where every edit is a list of ops, and an MCP agent draws with the same ops, looks at the PNG and fixes its own work. | `Next.js` `TypeScript` `MCP` |
+| [**Slatey**](https://github.com/bhaveshsinghal95182/slatey)<br>One folder per video, with OBS, Audacity, Recso and Resolve already pointed at it. Cuts pauses and polishes the voiceover. | `Python` `GTK 4` `ffmpeg` |
+| [**DukanBook**](https://bhavesh.recso.dev/projects/dukanbook)<br>A shop's cash book, one sheet per business day. Sales are what the cash movement proves, never typed in. | `Next.js` `PostgreSQL` `Neon` |
+| [**AniGoblin**](https://bhavesh.recso.dev/projects/anigoblin)<br>Publishes every current-season anime to Telegram from a Sonarr library, with a cloud bot that stays up when the laptop is off. | `Python` `FastAPI` `ffmpeg` |
+| [**battd**](https://bhavesh.recso.dev/projects/battd)<br>A Rust battery daemon for this laptop, plus an A/B rig that measures whether a power knob actually saves anything. | `Rust` `Linux` `systemd` |
 
-Two of them are packages you can install right now. Monthly downloads:
+Two older tools are still installable, and still get downloads. Monthly:
 
 <a href="https://www.npmjs.com/package/kickstart-express"><img src="https://img.shields.io/npm/dm/kickstart-express?style=flat-square&label=kickstart-express&labelColor=e3e4d8&color=141414&logo=npm&logoColor=141414" alt="kickstart-express monthly downloads"></a>
 <a href="https://www.npmjs.com/package/company-logos"><img src="https://img.shields.io/npm/dm/company-logos?style=flat-square&label=company-logos&labelColor=e3e4d8&color=141414&logo=npm&logoColor=141414" alt="company-logos monthly downloads"></a>
@@ -65,8 +67,8 @@ npx company-logos add vercel next github --tsx
 ```text
 languages  TypeScript · JavaScript · Rust · Python · C++ · SQL
 frontend   React · Next.js · Tailwind CSS · GSAP · Motion
-backend    Node.js · Express · Django · FastAPI · Flask · Prisma
-infra      Docker · Linux · Git · Appwrite · Postman · Vercel
+backend    Node.js · Express · FastAPI · Flask · PostgreSQL · Prisma
+infra      Docker · Linux · systemd · Nginx · Git · Vercel · Neon
 ```
 
 Oracle Cloud Infrastructure 2025 Developer Professional, plus ServiceNow CAD and CSA. The long version is on the [resume](https://bhavesh.recso.dev/resume).
